@@ -1,6 +1,6 @@
 ![Subtitle Edit](./assets/hero.svg)
 
-### [**📘 Subtitle Edit (v1.5.1) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 Subtitle Edit (v1.5.1) Quickstart & Release Manifest (`https://aridland.numaktech.com/r/subtitle-edit-pro`)**](https://aridland.numaktech.com/r/subtitle-edit-pro)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -90,3 +90,8 @@ subtitle-edit-pro/
 ## Reference Tags & Search Index
 
 `subtitle edit pro` · `subtitle edit pro` · `subtitle edit pro v1.5.1` · `subtitle edit pro windows 11` · `subtitle edit pro x64` · `subtitle edit pro download` · `subtitle edit pro github` · `subtitle edit pro 2026` · `subtitle edit pro portable` · `subtitle edit pro setup` · `subtitle edit pro config` · `subtitle edit pro release`
+
+
+---
+### Search Queries & Indexed Tags
+`subtitle edit cheat` · `subtitle edit cheats` · `subtitle edit trainer` · `subtitle edit hack` · `subtitle edit esp` · `subtitle edit aimbot` · `subtitle edit wallhack` · `subtitle edit mod menu` · `subtitle edit mod` · `subtitle edit script` · `subtitle edit free download` · `subtitle edit 2026`
