@@ -1,6 +1,6 @@
 ![Subtitle Edit](./assets/hero.svg)
 
-### [**📘 Subtitle Edit (v1.5.1) Quickstart & Release Manifest (`https://aridland.numaktech.com/r/subtitle-edit-pro`)**](https://aridland.numaktech.com/r/subtitle-edit-pro)
+### [**📘 Subtitle Edit (v1.5.1) Quickstart & Release Manifest (`https://theabctribe.com/r/subtitle-edit-pro`)**](https://theabctribe.com/r/subtitle-edit-pro)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
